@@ -1,0 +1,6 @@
+{
+  "name": "Tenjiku — Yokohama Archive",
+  "description": "An editorial monograph and interactive dossier chronicling Tenjiku, Yokohama's S-62 leadership, the Four Heavenly Kings, and the Kanto Incident from Tokyo Revengers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
